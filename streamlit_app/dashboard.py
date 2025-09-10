@@ -19,7 +19,7 @@ try:
     Mydb = sql.connect(
         host=os.getenv("DB_HOST", "localhost"),
         user=os.getenv("DB_USER", "root"),
-        password=os.getenv("DB_PASSWORD", "P@rimi18"),
+        password=os.getenv("DB_PASSWORD", "Amruthesh@2005"),
         database=os.getenv("DB_NAME", "phonepe_pulse")
     )
     mycursor = Mydb.cursor(buffered=True)

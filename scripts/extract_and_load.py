@@ -43,7 +43,7 @@ CREATE TABLE IF NOT EXISTS aggregated_transaction (
 print("✅ Table 'aggregated_transaction' checked/created successfully.")
 
 # Step 2: Define path to data
-data_path = r"D:\phonepe_data_dashboard\data\aggregated\transaction\country\india\state"
+data_path = r"C:\Users\Amrut\OneDrive\Desktop\phonepe_data_dashboard\data\aggregated\transaction\country\india\state"
 
 # Step 3: Load data into DataFrame
 clm = {
@@ -150,7 +150,7 @@ CREATE TABLE IF NOT EXISTS aggregated_user (
 print("✅ Table 'aggregated_user' checked/created successfully.")
 
 # Step 2: Define path to data
-data_path = r"D:\phonepe_data_dashboard\data\aggregated\user\country\india\state"
+data_path = r"C:\Users\Amrut\OneDrive\Desktop\phonepe_data_dashboard\data\aggregated\transaction\country\india\state"
 
 # Step 3: Load data into DataFrame
 clm = {
@@ -254,7 +254,7 @@ CREATE TABLE IF NOT EXISTS map_transaction (
 print("✅ Table 'map_transaction' checked/created successfully.")
 
 # Step 2: Define data path
-data_path = r"D:\phonepe_data_dashboard\data\map\transaction\hover\country\india\state"
+data_path = r"C:\Users\Amrut\OneDrive\Desktop\phonepe_data_dashboard\data\aggregated\transaction\country\india\state"
 
 clm = {
     'State': [], 'Year': [], 'Quarter': [],
@@ -350,7 +350,7 @@ CREATE TABLE IF NOT EXISTS map_user (
 print("✅ Table 'map_user' checked/created successfully.")
 
 # Step 2: Set path
-data_path = r"D:\phonepe_data_dashboard\data\map\user\hover\country\india\state"
+data_path = r"C:\Users\Amrut\OneDrive\Desktop\phonepe_data_dashboard\data\aggregated\transaction\country\india\state"
 
 clm = {
     'State': [], 'Year': [], 'Quarter': [],
@@ -443,7 +443,7 @@ CREATE TABLE IF NOT EXISTS top_transaction (
 print("✅ Table 'top_transaction' checked/created successfully.")
 
 # Step 2: Set path
-data_path = r"D:\phonepe_data_dashboard\data\top\transaction\country\india\state"
+data_path = r"C:\Users\Amrut\OneDrive\Desktop\phonepe_data_dashboard\data\aggregated\transaction\country\india\state"
 
 clm = {
     'State': [], 'Year': [], 'Quarter': [],
@@ -536,7 +536,7 @@ CREATE TABLE IF NOT EXISTS top_user (
 print("✅ Table 'top_user' checked/created successfully.")
 
 # Step 2: Set path
-data_path = r"D:\phonepe_data_dashboard\data\top\user\country\india\state"
+data_path = r"C:\Users\Amrut\OneDrive\Desktop\phonepe_data_dashboard\data\aggregated\transaction\country\india\state"
 
 clm = {
     'State': [], 'Year': [], 'Quarter': [],
@@ -624,7 +624,7 @@ CREATE TABLE IF NOT EXISTS aggregated_insurance (
 print("✅ Table 'aggregated_insurance' created.")
 
 # Load data
-path = r"D:\phonepe_data_dashboard\data\aggregated\insurance\country\india\state"
+path = r"C:\Users\Amrut\OneDrive\Desktop\phonepe_data_dashboard\data\aggregated\transaction\country\india\state"
 clm = {'State': [], 'Year': [], 'Quarter': [], 'Insurance_type': [], 'Insurance_count': [], 'Insurance_amount': []}
 
 for state in os.listdir(path):
@@ -696,7 +696,7 @@ CREATE TABLE IF NOT EXISTS map_insurance (
 """)
 
 # Path to data
-data_path = r"D:\phonepe_data_dashboard\data\map\insurance\country\india\state"
+data_path = r"C:\Users\Amrut\OneDrive\Desktop\phonepe_data_dashboard\data\aggregated\transaction\country\india\state"
 
 clm = {
     'State': [], 'Year': [], 'Quarter': [],
@@ -798,7 +798,7 @@ CREATE TABLE IF NOT EXISTS top_insurance (
 print("✅ Table 'top_insurance' checked/created successfully.")
 
 # Define path
-data_path = r"D:\phonepe_data_dashboard\data\top\insurance\country\india\state"
+data_path = r"C:\Users\Amrut\OneDrive\Desktop\phonepe_data_dashboard\data\aggregated\transaction\country\india\state"
 
 # Collect data
 clm = {
